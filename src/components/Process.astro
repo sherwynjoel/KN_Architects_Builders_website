@@ -1,55 +1,19 @@
 ---
-const steps = [
-  {
-    num: '01',
-    label: 'Consultation',
-    title: 'We Start by\nListening to You',
-    desc: 'Every great structure begins with a conversation. We sit with you — understanding your vision, your budget, your family, your aspirations — before we touch a single blueprint. This is where your dream takes its first breath.',
-    bullets: ['Site analysis & feasibility study', 'Budget planning & phasing', 'Vision alignment workshop'],
-    image: 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&q=85',
-    alt: 'Architects consulting with client over project plans',
-  },
-  {
-    num: '02',
-    label: 'Design',
-    title: 'Your Vision,\nRedrawn in Detail',
-    desc: 'Our architects translate your aspirations into precise architectural drawings and photorealistic 3D visualizations. Every room, every façade, every material choice is refined until the design feels undeniably right.',
-    bullets: ['Architectural & structural drawings', '3D renders & walkthroughs', 'Material & finish selection'],
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=85',
-    alt: 'Architect reviewing detailed architectural blueprints',
-  },
-  {
-    num: '03',
-    label: 'Construction',
-    title: 'Precision Built\nBrick by Brick',
-    desc: 'With approved plans in hand, our skilled craftsmen take over — building with premium materials, under rigorous supervision. Every milestone is tracked. Every standard is non-negotiable. You receive regular updates throughout.',
-    bullets: ['Dedicated project manager on-site', 'Weekly progress reporting', 'Quality inspections at every stage'],
-    image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=85',
-    alt: 'Construction site with skilled workers building',
-  },
-  {
-    num: '04',
-    label: 'Handover',
-    title: 'The Keys Are\nYours to Keep',
-    desc: 'We conduct a thorough quality audit before you ever step inside. Every finish is inspected, every system tested. Then we walk you through your new space — and hand you the keys to a home built exactly as promised.',
-    bullets: ['Full quality & snag inspection', 'Complete documentation handover', 'Post-handover support warranty'],
-    image: 'https://images.unsplash.com/photo-1560184897-ae75f418493e?w=900&q=85',
-    alt: 'Beautiful finished luxury home ready for handover',
-  },
-];
+import content from '../data/content.json';
+const { process: data } = content;
 ---
 
 <section class="process" id="process">
   <!-- Section header -->
   <div class="process-header" data-animate>
-    <span class="section-label">How We Work</span>
-    <h2 class="section-heading">A Process Built<br />Around You</h2>
-    <p class="process-intro">Four deliberate steps. One seamless experience.</p>
+    <span class="section-label" data-edit="process.label">{data.label}</span>
+    <h2 class="section-heading" data-edit="process.title" set:html={data.title}></h2>
+    <p class="process-intro" data-edit="process.intro">{data.intro}</p>
   </div>
 
   <!-- Steps -->
   <div class="process-steps">
-    {steps.map((step, i) => {
+    {data.steps.map((step, i) => {
       const isEven = i % 2 === 1;
       return (
         <div class={`process-step ${isEven ? 'step--reverse' : ''}`}>
@@ -57,23 +21,24 @@ const steps = [
           <div class="step-image-wrap" data-animate={isEven ? 'right' : 'left'}>
             <img
               src={step.image}
-              alt={step.alt}
+              alt={step.title}
               loading="lazy"
               class="step-image"
+              data-edit={`process.steps.${i}.image`}
             />
             <div class="step-image-overlay"></div>
             <!-- Step number watermark on image -->
-            <div class="step-watermark" aria-hidden="true">{step.num}</div>
+            <div class="step-watermark" aria-hidden="true" data-edit={`process.steps.${i}.num`}>{step.num}</div>
           </div>
 
           <!-- Content panel -->
           <div class="step-content" data-animate={isEven ? 'left' : 'right'}>
             <div class="step-content-inner">
               <div class="step-eyebrow">
-                <span class="step-num-label">{step.num}</span>
-                <span class="step-category">{step.label}</span>
+                <span class="step-num-label" data-edit={`process.steps.${i}.num`}>{step.num}</span>
+                <span class="step-category" data-edit={`process.steps.${i}.label`}>{step.label}</span>
               </div>
-              <h3 class="step-title">
+              <h3 class="step-title" data-edit={`process.steps.${i}.title`}>
                 {step.title.split('\n').map((line, j) => (
                   <>
                     {j > 0 && <br />}
@@ -82,10 +47,10 @@ const steps = [
                 ))}
               </h3>
               <div class="step-accent"></div>
-              <p class="step-desc">{step.desc}</p>
+              <p class="step-desc" data-edit={`process.steps.${i}.desc`}>{step.desc}</p>
               <ul class="step-bullets">
-                {step.bullets.map(b => (
-                  <li>
+                {step.bullets.map((b, k) => (
+                  <li data-edit={`process.steps.${i}.bullets.${k}`}>
                     <span class="bullet-dot" aria-hidden="true"></span>
                     {b}
                   </li>

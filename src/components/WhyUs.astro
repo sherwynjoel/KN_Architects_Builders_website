@@ -1,37 +1,24 @@
 ---
-const reasons = [
-  {
-    title: 'Transparent Pricing',
-    desc: 'No hidden costs. Detailed estimates before work begins — you always know exactly what you\'re paying for.',
-    icon: `<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M22 4l16 6v12c0 9-8 16-16 18C14 38 6 31 6 22V10l16-6z"/>
-      <path d="M15 22l5 5 9-9"/>
-    </svg>`,
-  },
-  {
-    title: 'On-Time Delivery',
-    desc: 'We respect deadlines as much as we respect design. Every milestone is tracked, managed, and met.',
-    icon: `<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-      <circle cx="22" cy="22" r="17"/>
-      <path d="M22 12v10l7 4"/>
-    </svg>`,
-  },
-  {
-    title: 'Premium Materials',
-    desc: 'Only the finest materials sourced from trusted suppliers — because quality built in lasts a lifetime.',
-    icon: `<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M22 5l5 11h11l-9 7 3 11-10-7-10 7 3-11-9-7h11z"/>
-    </svg>`,
-  },
-  {
-    title: 'End-to-End Service',
-    desc: 'From blueprint to handover, we manage everything — a single point of accountability for your entire project.',
-    icon: `<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M8 22h28M22 8v28"/>
-      <circle cx="22" cy="22" r="18"/>
-      <circle cx="22" cy="22" r="6"/>
-    </svg>`,
-  },
+import content from '../data/content.json';
+const { why_us: data } = content;
+
+const icons = [
+  `<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 4l16 6v12c0 9-8 16-16 18C14 38 6 31 6 22V10l16-6z"/>
+    <path d="M15 22l5 5 9-9"/>
+  </svg>`,
+  `<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <circle cx="22" cy="22" r="17"/>
+    <path d="M22 12v10l7 4"/>
+  </svg>`,
+  `<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 5l5 11h11l-9 7 3 11-10-7-10 7 3-11-9-7h11z"/>
+  </svg>`,
+  `<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 22h28M22 8v28"/>
+    <circle cx="22" cy="22" r="18"/>
+    <circle cx="22" cy="22" r="6"/>
+  </svg>`
 ];
 ---
 
@@ -41,16 +28,16 @@ const reasons = [
 
   <div class="why-inner">
     <div class="why-header" data-animate>
-      <span class="section-label">Why Us</span>
-      <h2 class="section-heading">Built on Trust,<br />Delivered with Precision</h2>
+      <span class="section-label" data-edit="why_us.label">{data.label}</span>
+      <h2 class="section-heading" data-edit="why_us.title" set:html={data.title}></h2>
     </div>
 
     <div class="why-grid">
-      {reasons.map((r, i) => (
+      {data.reasons.map((r, i) => (
         <div class="why-item" data-animate data-delay={String(i + 1)}>
-          <div class="why-icon" set:html={r.icon} />
-          <h3 class="why-title">{r.title}</h3>
-          <p class="why-desc">{r.desc}</p>
+          <div class="why-icon" set:html={icons[i]} />
+          <h3 class="why-title" data-edit={`why_us.reasons.${i}.title`}>{r.title}</h3>
+          <p class="why-desc" data-edit={`why_us.reasons.${i}.desc`}>{r.desc}</p>
         </div>
       ))}
     </div>

@@ -1,48 +1,24 @@
 ---
-const featuredProjects = [
-  {
-    name: 'Villa Serenity',
-    category: 'Residential',
-    image: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?w=900&q=80',
-    alt: 'Villa Serenity — modern residential villa',
-  },
-  {
-    name: 'The Meridian',
-    category: 'Interior Design',
-    image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700&q=80',
-    alt: 'The Meridian — luxury interior design',
-  },
-  {
-    name: 'Casa Nuvem',
-    category: 'Residential',
-    image: 'https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=700&q=80',
-    alt: 'Casa Nuvem — contemporary residence',
-  },
-  {
-    name: 'Apex Business Centre',
-    category: 'Commercial',
-    image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80',
-    alt: 'Apex Business Centre — commercial project',
-  },
-];
+import content from '../data/content.json';
+const { projects_preview: data } = content;
 ---
 
 <section class="projects-preview" id="projects">
   <div class="preview-header" data-animate>
     <div class="preview-header-left">
-      <span class="section-label">Our Work</span>
-      <h2 class="section-heading">Selected Projects</h2>
+      <span class="section-label" data-edit="projects_preview.label">{data.label}</span>
+      <h2 class="section-heading" data-edit="projects_preview.title">{data.title}</h2>
     </div>
     <a href="/projects" class="btn btn-outline-dark">View All Projects</a>
   </div>
 
   <div class="preview-grid">
-    {featuredProjects.map((p, i) => (
+    {data.items.slice(0, 4).map((p, i) => (
       <a href="/projects" class="project-card" data-animate data-delay={String(i + 1)}>
-        <img src={p.image} alt={p.alt} loading="lazy" />
+        <img src={p.img} alt={p.name} loading="lazy" data-edit={`projects_preview.items.${i}.img`} />
         <div class="project-overlay">
-          <span class="project-cat">{p.category}</span>
-          <span class="project-name">{p.name}</span>
+          <span class="project-cat" data-edit={`projects_preview.items.${i}.cat`}>{p.cat}</span>
+          <span class="project-name" data-edit={`projects_preview.items.${i}.name`}>{p.name}</span>
         </div>
       </a>
     ))}

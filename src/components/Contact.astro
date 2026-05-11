@@ -1,12 +1,12 @@
 ---
+import content from '../data/content.json';
+const { contact: data } = content;
 ---
 
 <section class="contact" id="contact">
   <div class="contact-header" data-animate>
-    <span class="section-label">Get In Touch</span>
-    <h2 class="section-heading">
-      Let's Build Something<br /><em>Extraordinary</em>
-    </h2>
+    <span class="section-label" data-edit="contact.label">{data.label}</span>
+    <h2 class="section-heading" data-edit="contact.title" set:html={data.title}></h2>
   </div>
 
   <div class="contact-inner">
@@ -23,7 +23,7 @@
         </div>
         <div class="detail-text">
           <strong>Address</strong>
-          <span>West Tambaram, Chennai<br />Tamil Nadu 600045</span>
+          <span data-edit="contact.address" set:html={data.address.replace(', ', '<br />')}></span>
         </div>
       </div>
 
@@ -35,7 +35,7 @@
         </div>
         <div class="detail-text">
           <strong>Phone</strong>
-          <span><a href="tel:+919876543210">+91 98765 43210</a></span>
+          <span><a href={`tel:${data.phone.replace(/\s/g, '')}`} data-edit="contact.phone">{data.phone}</a></span>
         </div>
       </div>
 
@@ -48,7 +48,7 @@
         </div>
         <div class="detail-text">
           <strong>Email</strong>
-          <span><a href="mailto:info@knbuilders.in">info@knbuilders.in</a></span>
+          <span><a href={`mailto:${data.email}`} data-edit="contact.email">{data.email}</a></span>
         </div>
       </div>
 
@@ -61,7 +61,7 @@
         </div>
         <div class="detail-text">
           <strong>Working Hours</strong>
-          <span>Mon–Sat, 9:00 AM – 6:00 PM</span>
+          <span data-edit="contact.hours">{data.hours}</span>
         </div>
       </div>
     </div>
@@ -115,7 +115,7 @@
       <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
       <circle cx="12" cy="9" r="2.5"/>
     </svg>
-    <span>West Tambaram, Chennai &mdash; Map</span>
+    <span data-edit="contact.address">{data.address.split(',')[0]} &mdash; Map</span>
   </div>
 </section>
 

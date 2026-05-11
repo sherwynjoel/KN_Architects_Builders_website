@@ -1,15 +1,18 @@
 ---
+import content from '../data/content.json';
+const { about } = content;
 ---
 
 <section class="about" id="about">
   <div class="about-inner">
     <div class="about-image-wrap" data-animate="left">
       <img
-        src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80"
+        src={about.image}
         alt="KN Architects team reviewing architectural plans"
         loading="lazy"
         width="600"
         height="700"
+        data-edit="about.image"
       />
       <div class="about-accent-border"></div>
       <div class="about-badge">
@@ -19,16 +22,13 @@
     </div>
 
     <div class="about-content" data-animate="right">
-      <span class="section-label">About Us</span>
-      <h2 class="section-heading">Building Dreams<br />Since 2014</h2>
-      <p class="about-body">
-        Founded in the heart of Chennai, KN Architects & Builders was born from a singular passion: to create spaces that endure. For over a decade, we have been transforming visions into living reality — from intimate family homes in Tambaram to landmark commercial developments across Tamil Nadu.
+      <span class="section-label" data-edit="about.label">{about.label}</span>
+      <h2 class="section-heading" data-edit="about.title" set:html={about.title}></h2>
+      <p class="about-body" data-edit="about.text1">
+        {about.text1}
       </p>
-      <p class="about-body">
-        Our philosophy is rooted in the belief that great architecture is not merely about aesthetics, but about how a space makes you feel — every morning, every evening, for decades to come. We blend modern design sensibilities with structural integrity, delivering projects on time and on budget without compromise.
-      </p>
-      <p class="about-body">
-        From blueprints to brickwork, from structural engineering to the finest interior finishes, we manage every dimension of your project with the precision it deserves.
+      <p class="about-body" data-edit="about.text2">
+        {about.text2}
       </p>
       <a href="#contact" class="about-link">
         Begin Your Project

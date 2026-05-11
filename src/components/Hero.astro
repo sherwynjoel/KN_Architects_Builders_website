@@ -1,17 +1,18 @@
 ---
+import content from '../data/content.json';
+const { hero } = content;
 ---
 
 <section class="hero" id="home">
-  <div class="hero-bg"></div>
+  <div class="hero-bg" style={`background-image: url('${hero.bg}')`} data-edit="hero.bg"></div>
   <div class="hero-overlay"></div>
 
   <div class="hero-content">
-    <div class="hero-eyebrow">Chennai's Premier Architecture Studio</div>
-    <h1 class="hero-headline">
-      Where Vision<br /><em>Meets</em> Structure
+    <div class="hero-eyebrow" data-edit="hero.eyebrow">{hero.eyebrow}</div>
+    <h1 class="hero-headline" data-edit="hero.headline" set:html={hero.headline}>
     </h1>
-    <p class="hero-sub">
-      Crafting timeless architectural masterpieces across Chennai for over a decade
+    <p class="hero-sub" data-edit="hero.sub">
+      {hero.sub}
     </p>
     <div class="hero-accent-line"></div>
     <div class="hero-buttons">
@@ -29,24 +30,14 @@
 <!-- Stats Ribbon -->
 <div class="stats-ribbon">
   <div class="stats-inner">
-    <div class="stat-item" data-animate>
-      <div class="stat-number">
-        <span class="count-up" data-target="10">0</span><sup>+</sup>
+    {hero.stats.map((stat, i) => (
+      <div class="stat-item" data-animate data-delay={i * 2}>
+        <div class="stat-number">
+          <span class="count-up" data-target={stat.target} data-edit={`hero.stats.${i}.target`}>0</span><sup>+</sup>
+        </div>
+        <p class="stat-label" data-edit={`hero.stats.${i}.label`}>{stat.label}</p>
       </div>
-      <p class="stat-label">Years Experience</p>
-    </div>
-    <div class="stat-item" data-animate data-delay="2">
-      <div class="stat-number">
-        <span class="count-up" data-target="500">0</span><sup>+</sup>
-      </div>
-      <p class="stat-label">Happy Clients</p>
-    </div>
-    <div class="stat-item" data-animate data-delay="4">
-      <div class="stat-number">
-        <span class="count-up" data-target="200">0</span><sup>+</sup>
-      </div>
-      <p class="stat-label">Projects Completed</p>
-    </div>
+    ))}
   </div>
 </div>
 

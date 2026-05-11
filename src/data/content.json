@@ -1,0 +1,191 @@
+{
+  "hero": {
+    "bg": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=90",
+    "eyebrow": "CHENNAI'S PREMIER ARCHITECTURE STUDIO",
+    "headline": "Where Vision<br><em>Meets</em> Structure",
+    "sub": "Crafting timeless architectural masterpieces across Chennai for over a decade",
+    "stats": [
+      {
+        "target": "10",
+        "label": "YEARS EXPERIENCE"
+      },
+      {
+        "target": "100",
+        "label": "HAPPY CLIENTS"
+      },
+      {
+        "target": "50",
+        "label": "PROJECTS COMPLETED"
+      }
+    ]
+  },
+  "about": {
+    "image": "https://images.unsplash.com/photo-1503387762-592dea58ef21?w=800&q=80",
+    "label": "ABOUT US",
+    "title": "Building Dreams Since 2014",
+    "text1": "Founded on the principles of integrity and innovation, KN Architects & Builders has grown from a boutique design studio into one of Chennai's most respected construction firms.",
+    "text2": "Our philosophy is simple: we don't just build structures; we create environments that inspire. Every project is a collaboration between our technical expertise and your unique vision."
+  },
+  "services": {
+    "label": "WHAT WE DO",
+    "title": "Comprehensive Design<br>&amp; Build Solutions",
+    "list": [
+      {
+        "title": "Architectural Design",
+        "desc": "Custom blueprints tailored to your vision, lifestyle, and site conditions — where every dimension serves a purpose."
+      },
+      {
+        "title": "Structural Engineering",
+        "desc": "Rock-solid structural plans that ensure safety and longevity — because the strength of a home is its foundation."
+      },
+      {
+        "title": "Interior Design",
+        "desc": "Elegant interiors that balance aesthetics with everyday functionality — spaces that tell your story with every detail."
+      },
+      {
+        "title": "Residential Construction",
+        "desc": "End-to-end home construction with premium materials and finishes — your dream home, built to last generations."
+      },
+      {
+        "title": "Commercial Construction",
+        "desc": "Office spaces, retail outlets, and commercial buildings built to spec — delivering environments that inspire."
+      },
+      {
+        "title": "Renovation &amp;amp;amp; Remodeling",
+        "desc": "Breathe new life into existing spaces with modern upgrades — transforming what is into what it could become."
+      }
+    ]
+  },
+  "projects_preview": {
+    "label": "OUR WORK",
+    "title": "Selected Projects",
+    "items": [
+      {
+        "img": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+        "cat": "RESIDENTIAL",
+        "name": "Villa Serenity"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+        "cat": "COMMERCIAL",
+        "name": "The Meridian"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80",
+        "cat": "INTERIOR",
+        "name": "Skyline Penthouse"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80",
+        "cat": "RENOVATION",
+        "name": "Heritage Renewal"
+      }
+    ]
+  },
+  "why_us": {
+    "label": "WHY US",
+    "title": "Built on Trust,<br>Delivered with Precision",
+    "reasons": [
+      {
+        "title": "Transparent Pricing",
+        "desc": "No hidden costs. Detailed estimates before work begins — you always know exactly what you're paying for."
+      },
+      {
+        "title": "On-Time Delivery",
+        "desc": "We respect deadlines as much as we respect design. Every milestone is tracked, managed, and met."
+      },
+      {
+        "title": "Premium Materials",
+        "desc": "Only the finest materials sourced from trusted suppliers — because quality built in lasts a lifetime."
+      },
+      {
+        "title": "End-to-End Service",
+        "desc": "From blueprint to handover, we manage everything — a single point of accountability for your entire project."
+      }
+    ]
+  },
+  "testimonials": {
+    "label": "CLIENT STORIES",
+    "title": "What Our Clients Say",
+    "list": [
+      {
+        "text": "KN Architects transformed our vision into a masterpiece. Their attention to detail in the structural phase was impressive.",
+        "name": "Rajesh Kumar",
+        "location": "Velachery, Chennai"
+      },
+      {
+        "text": "The interior design team has a magical touch. Our home feels twice as large and infinitely more elegant.",
+        "name": "Priya Venkatesh",
+        "location": "Adyar, Chennai"
+      },
+      {
+        "text": "Professional, transparent, and timely. They are truly the gold standard for construction in Chennai.",
+        "name": "Suresh Balaji",
+        "location": "Tambaram, Chennai"
+      }
+    ]
+  },
+  "process": {
+    "label": "OUR PROCESS",
+    "title": "How We Bring Your<br>Vision to Life",
+    "intro": "Four deliberate steps. One seamless experience.",
+    "steps": [
+      {
+        "image": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&q=85",
+        "num": "01",
+        "label": "CONSULTATION",
+        "title": "We Start by&amp;amp;lt;br&amp;amp;gt;Listening to You",
+        "desc": "Every great structure begins with a conversation. We sit with you — understanding your vision, your budget, your family, your aspirations — before we touch a single blueprint.",
+        "bullets": [
+          "Site analysis & feasibility study",
+          "Budget planning & phasing",
+          "Vision alignment workshop"
+        ]
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=85",
+        "num": "02",
+        "label": "DESIGN",
+        "title": "Your Vision,&amp;amp;lt;br&amp;amp;gt;Redrawn in Detail",
+        "desc": "Our architects translate your aspirations into precise architectural drawings and photorealistic 3D visualizations. Every room, every façade, every material choice is refined.",
+        "bullets": [
+          "Architectural & structural drawings",
+          "3D renders & walkthroughs",
+          "Material & finish selection"
+        ]
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=85",
+        "num": "03",
+        "label": "CONSTRUCTION",
+        "title": "Precision Built&amp;amp;lt;br&amp;amp;gt;Brick by Brick",
+        "desc": "With approved plans in hand, our skilled craftsmen take over — building with premium materials, under rigorous supervision. Every milestone is tracked. Every standard is non-negotiable.",
+        "bullets": [
+          "Dedicated project manager on-site",
+          "Weekly progress reporting",
+          "Quality inspections at every stage"
+        ]
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1560184897-ae75f418493e?w=900&q=85",
+        "num": "04",
+        "label": "HANDOVER",
+        "title": "The Keys Are&amp;amp;lt;br&amp;amp;gt;Yours to Keep",
+        "desc": "We conduct a thorough quality audit before you ever step inside. Every finish is inspected, every system tested. Then we walk you through your new space — and hand you the keys.",
+        "bullets": [
+          "Full quality & snag inspection",
+          "Complete documentation handover",
+          "Post-handover support warranty"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "label": "CONTACT US",
+    "title": "Start Your Journey",
+    "address": "WEST TAMBARAM — MAP — MAP — MAP",
+    "phone": "+91 98765 43210",
+    "email": "info@knbuilders.in",
+    "hours": "Mon–Sat, 9:00 AM – 6:00 PM"
+  }
+}
